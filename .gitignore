@@ -1,0 +1,16 @@
+# IDE files
+.idea/
+.vscode/
+*.iml
+# Java compiled files
+*.class
+out/
+bin/
+target/
+build/
+# Environment secrets
+.env
+.env.*
+!.env.example
+# Runtime data
+backend/data/
