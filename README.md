@@ -1,5 +1,4 @@
 # Library Management System
-
 A small library app: manage books, members and loans. The backend is plain Java (no Spring Boot, no database)
 and the frontend is HTML, CSS and JavaScript.
 
